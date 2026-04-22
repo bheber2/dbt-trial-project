@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: common
+    database: SANDBOX
+    schema: dbt_bheber
+    tables:
+      - name: customers
+      - name: orders

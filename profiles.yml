@@ -1,0 +1,14 @@
+  dbt-trial-project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: toc34157.us-east-1     # e.g. abc12345.us-east-1
+      user: BHEBER
+      password: SnfMetrics2018!
+      role: SYSADMIN              # e.g. ACCOUNTADMIN or a custom role
+      database: SANDBOX
+      warehouse: COMPUTE_WH
+      schema: dbt_bheber
+      threads: 4
+      client_session_keep_alive: false
